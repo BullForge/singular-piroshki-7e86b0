@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bull Berg AI Horde 30-day benchmark command center for OpenAI, nexos.ai, Groq, xAI, and local RTX hardware."
+    />
+    <title>Bull Berg AI Horde | 30-Day AI Stack Test</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="neuralCanvas" aria-hidden="true"></canvas>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#command" aria-label="Bull Berg AI Horde command center">
+          <span class="brand-mark">BB</span>
+          <span>
+            <strong>Bull Berg AI Horde</strong>
+            <small>30-Day AI Stack Test</small>
+          </span>
+        </a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#stack">Stack</a>
+          <a href="#scenarios">Scenarios</a>
+          <a href="#scorecard">Scorecard</a>
+          <a href="#hardware">Hardware</a>
+        </nav>
+      </header>
+
+      <main id="command">
+        <section class="command-hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow">Bull Berg personal agent operating system</p>
+            <h1 id="hero-title">30-Day AI Stack Test Command Center</h1>
+            <p class="hero-lede">
+              One mission: find the best mix of OpenAI, nexos.ai, Groq, xAI,
+              and local RTX machines for secretary automation, brand agents,
+              coding, creative work, and private local workflows.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#scorecard">Score Systems</a>
+              <a class="button ghost" href="#scenarios">Run Test Cases</a>
+            </div>
+          </div>
+
+          <aside class="mission-panel" aria-labelledby="mission-title">
+            <p class="eyebrow">current trial</p>
+            <h2 id="mission-title">Bull Berg AI Horde v1</h2>
+            <dl class="mission-metrics">
+              <div>
+                <dt>30</dt>
+                <dd>Days</dd>
+              </div>
+              <div>
+                <dt>5</dt>
+                <dd>Systems</dd>
+              </div>
+              <div>
+                <dt>5</dt>
+                <dd>Workflows</dd>
+              </div>
+              <div>
+                <dt>9</dt>
+                <dd>Scores</dd>
+              </div>
+            </dl>
+            <div class="decision-callout">
+              <span>Decision rule</span>
+              <strong>Least expensive model only after reliability passes.</strong>
+            </div>
+          </aside>
+        </section>
+
+        <section class="section stack-section" id="stack" aria-labelledby="stack-title">
+          <div class="section-heading">
+            <p class="eyebrow">system roles</p>
+            <h2 id="stack-title">One Horde, Different Jobs</h2>
+            <p>
+              The winning setup is not a single vendor. It is a routing map
+              that gives each system the work it is naturally good at.
+            </p>
+          </div>
+          <div class="stack-grid">
+            <article class="stack-card accent-openai">
+              <span class="system-code">OAI</span>
+              <h3>OpenAI / GPT Plus / Codex</h3>
+              <p>Reasoning-heavy work, code, agent design, brand strategy, product architecture, and long-context planning.</p>
+              <strong>Primary brain for high-trust decisions.</strong>
+            </article>
+            <article class="stack-card accent-nexos">
+              <span class="system-code">NXS</span>
+              <h3>nexos.ai</h3>
+              <p>Cost routing, fallback, multi-model comparison, governance, observability, and cheaper bulk execution.</p>
+              <strong>Gateway for low-risk scale and budget control.</strong>
+            </article>
+            <article class="stack-card accent-groq">
+              <span class="system-code">GRQ</span>
+              <h3>Groq</h3>
+              <p>Instant classification, routing, short replies, command parsing, and latency-sensitive assistant steps.</p>
+              <strong>Speed lane for compact tasks.</strong>
+            </article>
+            <article class="stack-card accent-xai">
+              <span class="system-code">XAI</span>
+              <h3>xAI / Grok</h3>
+              <p>X-aware context, social and news pulse, cultural research, and market sentiment checks.</p>
+              <strong>Outside-world signal scanner.</strong>
+            </article>
+            <article class="stack-card accent-local">
+              <span class="system-code">RTX</span>
+              <h3>Local RTX Machines</h3>
+              <p>Private memory, document indexing, local test agents, image/video experiments, and offline fallback.</p>
+              <strong>Private lab for sensitive context.</strong>
+            </article>
+          </div>
+        </section>
+
+        <section class="section scenarios-section" id="scenarios" aria-labelledby="scenarios-title">
+          <div class="section-heading">
+            <p class="eyebrow">benchmark missions</p>
+            <h2 id="scenarios-title">Real Work Beats Demo Prompts</h2>
+            <p>
+              Each scenario tests the exact work the Bull Berg operating system
+              must handle before it deserves trust.
+            </p>
+          </div>
+          <div class="scenario-tabs" aria-label="Scenario filters">
+            <button class="tab-button is-active" type="button" data-filter="all">All</button>
+            <button class="tab-button" type="button" data-filter="secretary">Secretary</button>
+            <button class="tab-button" type="button" data-filter="brand">Brand</button>
+            <button class="tab-button" type="button" data-filter="coding">Coding</button>
+            <button class="tab-button" type="button" data-filter="creative">Creative</button>
+            <button class="tab-button" type="button" data-filter="local">Local</button>
+          </div>
+          <div class="scenario-grid">
+            <article class="scenario-card" data-scenario="secretary">
+              <span>01</span>
+              <h3>Secretary Agent</h3>
+              <p>Schedule, cancel, reschedule, answer SMS/email/voice, and escalate risky cases before damage is possible.</p>
+              <ul>
+                <li>Calendar accuracy</li>
+                <li>Voice tone control</li>
+                <li>Human approval gates</li>
+              </ul>
+            </article>
+            <article class="scenario-card" data-scenario="brand">
+              <span>02</span>
+              <h3>Brand Brain</h3>
+              <p>Ingest brand docs, app plans, tone, offers, and future vision, then make consistent decisions under pressure.</p>
+              <ul>
+                <li>Memory consistency</li>
+                <li>Positioning strength</li>
+                <li>Persona discipline</li>
+              </ul>
+            </article>
+            <article class="scenario-card" data-scenario="coding">
+              <span>03</span>
+              <h3>Coding Trial</h3>
+              <p>Build or fix one real feature in kinetic-os or relentless-app with measurable quality and clean handoff notes.</p>
+              <ul>
+                <li>Implementation quality</li>
+                <li>Debugging depth</li>
+                <li>Test discipline</li>
+              </ul>
+            </article>
+            <article class="scenario-card" data-scenario="creative">
+              <span>04</span>
+              <h3>Creative Work</h3>
+              <p>Generate campaign ideas, marketing copy, landing-page polish, image concepts, and video direction.</p>
+              <ul>
+                <li>Originality</li>
+                <li>Conversion clarity</li>
+                <li>Brand fit</li>
+              </ul>
+            </article>
+            <article class="scenario-card" data-scenario="local">
+              <span>05</span>
+              <h3>Local Privacy</h3>
+              <p>Run local models for sensitive personal context and compare quality, cost, speed, and privacy boundaries.</p>
+              <ul>
+                <li>Offline capability</li>
+                <li>Private document search</li>
+                <li>Fallback reliability</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="section score-section" id="scorecard" aria-labelledby="score-title">
+          <div class="section-heading">
+            <p class="eyebrow">live scorecard</p>
+            <h2 id="score-title">Score What Actually Matters</h2>
+            <p>
+              Scores stay in this browser. Start with the default baseline,
+              adjust after each test, then export the decision brief.
+            </p>
+          </div>
+
+          <div class="score-toolbar" aria-label="Scorecard actions">
+            <button class="button primary" id="downloadBriefButton" type="button">Download Brief</button>
+            <button class="button ghost" id="resetScoresButton" type="button">Reset Scores</button>
+          </div>
+
+          <div class="leaderboard" id="leaderboard" aria-live="polite"></div>
+          <div class="scoreboard" id="scoreboard"></div>
+        </section>
+
+        <section class="section cadence-section" aria-labelledby="cadence-title">
+          <div class="section-heading">
+            <p class="eyebrow">30-day cadence</p>
+            <h2 id="cadence-title">Four Sprints And One Decision</h2>
+          </div>
+          <div class="cadence-grid">
+            <article>
+              <span>Days 1-7</span>
+              <h3>Baseline</h3>
+              <p>Run the same prompt pack across all systems. Capture quality, speed, and cost before tuning anything.</p>
+            </article>
+            <article>
+              <span>Days 8-14</span>
+              <h3>Workflow Trials</h3>
+              <p>Test secretary, brand, coding, creative, and local privacy workflows with realistic Bull Berg material.</p>
+            </article>
+            <article>
+              <span>Days 15-21</span>
+              <h3>Routing Rules</h3>
+              <p>Assign each task type to the cheapest system that still meets reliability and brand standards.</p>
+            </article>
+            <article>
+              <span>Days 22-29</span>
+              <h3>Stress Tests</h3>
+              <p>Run failure cases, bad inputs, urgent scheduling conflicts, customer tone shifts, and privacy-sensitive material.</p>
+            </article>
+            <article>
+              <span>Day 30</span>
+              <h3>Stack Verdict</h3>
+              <p>Lock the production map: primary brain, gateway, speed lane, social scanner, and local private lab.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section hardware-section" id="hardware" aria-labelledby="hardware-title">
+          <div class="hardware-copy">
+            <p class="eyebrow">local compute lane</p>
+            <h2 id="hardware-title">The RTX Lab Is Part Of The Stack</h2>
+            <p>
+              Your machines are not just endpoints. They are the private lab
+              for sensitive memory, document indexing, local agent testing,
+              and creative generation before anything touches a cloud route.
+            </p>
+          </div>
+          <div class="hardware-grid">
+            <article>
+              <img src="6_RTX-5080-THE-ENTHUSIAST-TITAN.png" alt="RTX 5080 visual card" />
+              <h3>RTX 5080 Desktop</h3>
+              <p>Main local AI workstation for heavier private runs and benchmark experiments.</p>
+            </article>
+            <article>
+              <img src="11_MOBILE-APP-DEVELOPMENT.png" alt="Mobile app development visual card" />
+              <h3>MSI Vector 16 AI</h3>
+              <p>RTX laptop upgraded from 16GB to 32GB RAM for mobile agent work and testing.</p>
+            </article>
+            <article>
+              <img src="13_GALLERY.png" alt="Creative gallery visual card" />
+              <h3>MSI Creator Z16</h3>
+              <p>RTX 4070 with 64GB RAM and touchscreen for creative, marketing, and visual work.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section rules-section" aria-labelledby="rules-title">
+          <div class="section-heading">
+            <p class="eyebrow">trust gates</p>
+            <h2 id="rules-title">Cheap Is Good. Correct Is Mandatory.</h2>
+          </div>
+          <div class="rules-grid">
+            <article>
+              <h3>Low Risk</h3>
+              <p>Summaries, tagging, first drafts, classification, idea variants, and bulk extraction can use cost routing.</p>
+            </article>
+            <article>
+              <h3>Medium Risk</h3>
+              <p>Customer replies, brand claims, research synthesis, and workflow decisions need stronger models or review.</p>
+            </article>
+            <article>
+              <h3>High Risk</h3>
+              <p>Cancellations, calendar commitments, payments, legal claims, health guidance, and reputation-sensitive actions require human approval.</p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Bull Berg AI Horde - 30-Day AI Stack Test</p>
+        <div>
+          <a href="#command">Command</a>
+          <a href="#scorecard">Scorecard</a>
+          <a href="#hardware">Hardware</a>
+          <a href="https://bulltheaiprophet.blogspot.com/" target="_blank" rel="noreferrer">Blogspot</a>
+        </div>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
